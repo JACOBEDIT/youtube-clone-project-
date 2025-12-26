@@ -1,0 +1,5 @@
+{
+  "name": "StreamLine - Premium Video Sharing Platform",
+  "description": "A high-fidelity YouTube clone built with React, Tailwind CSS, and TypeScript, featuring video discovery, user authentication, channel management, and an interactive video player with comment systems.",
+  "requestFramePermissions": []
+}
